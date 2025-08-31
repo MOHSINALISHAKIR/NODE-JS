@@ -1,0 +1,12 @@
+{
+  "name": "01-intro",
+  "version": "1.0.0",
+  "description": "Nodejs is js run time environment \r  You can run js outside of the browser js can talk to native machine because of c++ you can create webservers in js language .",
+  "main": "hello.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
