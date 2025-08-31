@@ -1,0 +1,12 @@
+{
+  "name": "02-modules",
+  "version": "1.0.0",
+  "description": "break down large and complex code into small blockes.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
